@@ -36,7 +36,7 @@ namespace {
                                                  IntFuncts::Linear(0.000161, -236));
     
     SensorDataCalibrator loxVenturi1_calibration(INT_SELECTOR_FUNCT(loxVenturi),
-                                                 IntFuncts::Linear(62.2, -243));
+                                                 IntFuncts::Linear(0.0001, -0.6423));
 
     SensorDataCalibrator loxVenturi2_calibration(INT_SELECTOR_FUNCT(loxVenturi2),
                                                  IntFuncts::Linear(0.000163, -247));

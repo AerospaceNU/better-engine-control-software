@@ -26,7 +26,7 @@ namespace{
 
         // data.n2pressDucer = propPacket.adc12; //NOT USED
 
-        data.loxVenturi = propPacket.adc4; //DONE
+        data.loxVenturi = propPacket.adc0; //DONE
         data.loxVenturi2 = propPacket.adc3; //DONE
         data.kerVenturi = propPacket.adc5; //DONE
         data.kerVenturi2 = propPacket.adc11; 
@@ -41,7 +41,7 @@ namespace{
 
         // data.orificeUpstreamDucer = propPacket.adc2; //NOT USED 3-16
 
-        data.loxTankDucer = propPacket.adc0; //added
+        data.loxTankDucer = propPacket.adc4; //added
         data.loxFlowDucer = propPacket.adc8; //added //not used but kept 3-16
         data.kerFlowDucer = propPacket.adc7; //added
         data.chamberDucer = propPacket.adc1; //added 4-7
